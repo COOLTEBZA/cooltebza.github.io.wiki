@@ -1,12 +1,19 @@
-### Special Thanks     ### Software Tools Used
+### Special Thanks  
 
-* Tebogo Skosana       HTML
-* Google               JavaScript
-* Facebook             CSS
-* Microsoft            Python
-* etc...               CSharp(pending)
-                       Github(pending)
-                       VB(pending)
-                       C++(pending)
-                       PHP(Progress)
+* Tebogo Skosana       
+* Google               
+* Facebook             
+* Microsoft            
+* etc...               
 
+### Software Tools Used
+
+* HTML
+* JavaScript
+* CSS
+* Python
+* CSharp(pending)
+* Github(pending)
+* VB(pending)
+* C++(pending)
+* PHP(Progress)
